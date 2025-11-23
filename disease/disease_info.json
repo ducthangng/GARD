@@ -1,0 +1,152 @@
+[
+  {
+    "disease_id": "DIS_TOMATO_LB",
+    "folder_name": "Tomato___Early_blight",
+    "info": {
+      "disease": {
+        "name": "Tomato Early Blight",
+        "scientific_name": "Alternaria solani",
+        "description_text": "A common fungal infection that primarily targets the foliage, stems, and fruit of tomato plants. It typically begins on older, lower leaves and progresses upward, characterized by distinctive 'bullseye' patterned lesions that can cause severe defoliation and yield reduction."
+      },
+      "symptoms": [
+        {
+          "name": "Target-Board Leaf Lesions",
+          "visual_description": "Circular to irregular spots, dark brown or black in color, featuring concentric rings that resemble a target or bullseye. The texture appears dry and papery."
+        },
+        {
+          "name": "Chlorotic Halo",
+          "visual_description": "A diffuse, bright yellow zone of tissue surrounding the dark necrotic spots. As the disease progresses, this yellowing expands until the entire leaf turns yellow."
+        },
+        {
+          "name": "Stem Cankers",
+          "visual_description": "Dark, slightly sunken, elongated or oval-shaped lesions on the main stem or branches, often displaying the characteristic concentric ring texture."
+        },
+        {
+          "name": "Apical Fruit Rot",
+          "visual_description": "Large, sunken, dark brown to black spots typically occurring near the stem end of the fruit. The texture is leathery or velvety with visible concentric ridges."
+        }
+      ],
+      "environment": {
+        "condition": "Warm temperatures combined with high humidity, heavy dew, or frequent rain.",
+        "value_range": "24°C - 29°C (75°F - 85°F)"
+      },
+      "control_methods": [
+        {
+          "name": "Crop Rotation",
+          "type": "Cultural",
+          "instruction": "Rotate crops to ensure tomatoes, potatoes, or eggplants are not planted in the same location for at least 2 to 3 years to starve the soil-borne fungus."
+        },
+        {
+          "name": "Mulching and Pruning",
+          "type": "Physical",
+          "instruction": "Apply mulch to the base of plants to prevent soil spores from splashing onto lower leaves. Prune the bottom 20-30cm of leaves to improve airflow and reduce humidity."
+        },
+        {
+          "name": "Copper Fungicide",
+          "type": "Chemical",
+          "instruction": "Apply a fixed copper fungicide spray preventatively or at the very first sign of spots, reapplying every 7-10 days or after rain."
+        }
+      ]
+    }
+  },
+  {
+    "disease_id": "DIS_TOMATO_EB",
+    "folder_name": "Tomato___Late_blight",
+    "info": {
+      "disease": {
+        "name": "Tomato Late Blight",
+        "scientific_name": "Phytophthora infestans",
+        "description_text": "A devastating disease caused by an oomycete (water mold) rather than a true fungus. It spreads rapidly in cool, wet weather, capable of killing mature plants within days. It affects all plant parts and is famously responsible for the Irish Potato Famine."
+      },
+      "symptoms": [
+        {
+          "name": "Water-Soaked Leaf Lesions",
+          "visual_description": "Large, irregular spots that appear 'greasy' or water-soaked. They start as pale green or gray-green shapes and rapidly turn necrotic dark brown or black, often crossing major leaf veins."
+        },
+        {
+          "name": "White Sporulation Rings",
+          "visual_description": "A delicate, fuzzy white mold (mycelium) visible primarily on the undersides of leaves, typically forming a ring around the outer edge of the dark lesions during humid conditions."
+        },
+        {
+          "name": "Greasy Stem Lesions",
+          "visual_description": "Dark brown to black discoloration on stems and petioles that looks oily or greasy. Unlike Early Blight, these lesions are not sunken and do not have concentric rings."
+        },
+        {
+          "name": "Mahogany Fruit Rot",
+          "visual_description": "Golden to chocolate-brown (mahogany) patches on the fruit. The texture is firm, rough, and leathery, unlike the soft, mushy rot associated with other diseases."
+        }
+      ],
+      "environment": {
+        "condition": "Cool nights and warm days with extended wetness (rain, fog, or heavy dew).",
+        "value_range": "10°C - 24°C (50°F - 75°F) with humidity >90%"
+      },
+      "control_methods": [
+        {
+          "name": "Immediate Sanitation",
+          "type": "Physical",
+          "instruction": "Remove and destroy infected plants immediately. Do not compost them, as the oomycete can survive. Bag the plant material to prevent spores from spreading during removal."
+        },
+        {
+          "name": "Preventative Fungicide",
+          "type": "Chemical",
+          "instruction": "Apply fungicides containing chlorothalonil or copper before the disease appears if weather conditions are favorable. Late Blight is difficult to cure once established."
+        },
+        {
+          "name": "Drip Irrigation",
+          "type": "Cultural",
+          "instruction": "Use drip irrigation instead of overhead watering to keep foliage dry, as the spores require moisture films on leaves to germinate and infect."
+        }
+      ]
+    }
+  },
+  {
+    "disease_id": "DIS_TOMATO_LM",
+    "folder_name": "Tomato___Leaf_mold",
+    "info": {
+      "disease": {
+        "name": "Tomato Leaf Mold",
+        "scientific_name": "Passalora fulva (syn. Cladosporium fulvum)",
+        "description_text": "A fungal disease most common in greenhouses or high tunnels due to poor air circulation. It primarily attacks foliage, causing leaves to curl, wither, and drop, which significantly reduces fruit yield."
+      },
+      "symptoms": [
+        {
+          "name": "Upper Surface Chlorosis",
+          "visual_description": "Pale green or yellowish spots appearing on the top side of older leaves. These spots have indefinite, diffuse margins and lack the concentric rings found in Early Blight."
+        },
+        {
+          "name": "Lower Surface Fungal Growth",
+          "visual_description": "Patches of dense, velvety mold found on the underside of the leaf, directly beneath the yellow spots. The color ranges from olive-green to purplish-brown."
+        },
+        {
+          "name": "Leaf Curling and Necrosis",
+          "visual_description": "As the infection advances, the leaf tissue becomes brittle and brown. The leaves often curl longitudinally and wither, but typically remain attached to the stem."
+        },
+        {
+          "name": "Blossom/Fruit Infection (Rare)",
+          "visual_description": "Smooth, black, leathery rot appearing on the stem end of the fruit. This is less common than foliar symptoms."
+        }
+      ],
+      "environment": {
+        "condition": "High relative humidity is the critical driver, often caused by poor ventilation in covered growing spaces.",
+        "value_range": "Humidity >85% and temperatures between 21°C - 24°C (70°F - 75°F)"
+      },
+      "control_methods": [
+        {
+          "name": "Ventilation Management",
+          "type": "Cultural",
+          "instruction": "Increase spacing between plants and use fans or open vents in greenhouses to keep relative humidity below 85% and promote air circulation."
+        },
+        {
+          "name": "Resistant Varieties",
+          "type": "Genetic",
+          "instruction": "Select hybrid tomato varieties labeled with resistance code 'Cf', which indicates genetic resistance to specific races of Cladosporium fulvum."
+        },
+        {
+          "name": "Calcium Chloride Spray",
+          "type": "Chemical/Organic",
+          "instruction": "Apply calcium chloride based sprays, which have been shown to reduce the severity of fungal growth when applied at the onset of symptoms."
+        }
+      ]
+    }
+  }
+]

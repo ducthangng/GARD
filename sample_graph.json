@@ -1,0 +1,113 @@
+{
+  "nodes": [
+    {
+      "id": "n0",
+      "position": { "x": 0, "y": 0 },
+      "caption": "Disease",
+      "labels": [],
+      "properties": {
+        "name": "Tomato Late Blight",
+        "scientific_name": "Phytophthora infestans",
+        "text_embedding": "[vector...]",
+        "visual_prototype": "[vector...]"
+      },
+      "style": { "background-color": "#ff7597" }
+    },
+    {
+      "id": "n1",
+      "position": { "x": 300, "y": 0 },
+      "caption": "Plant",
+      "labels": [],
+      "properties": {
+        "name": "Tomato",
+        "family": "Solanaceae"
+      },
+      "style": { "background-color": "#68bdf6" }
+    },
+    {
+      "id": "n2",
+      "position": { "x": 0, "y": 250 },
+      "caption": "Symptom",
+      "labels": [],
+      "properties": {
+        "name": "Water-soaked spots",
+        "visual_feature_ref": "[vector...]"
+      },
+      "style": { "background-color": "#ffd86e" }
+    },
+    {
+      "id": "n3",
+      "position": { "x": -300, "y": 0 },
+      "caption": "Environment",
+      "labels": [],
+      "properties": {
+        "condition": "High Humidity",
+        "value": ">90%"
+      },
+      "style": { "background-color": "#a5abb6" }
+    },
+    {
+      "id": "n4",
+      "position": { "x": 0, "y": -200 },
+      "caption": "ControlMethod",
+      "labels": [],
+      "properties": {
+        "name": "Fungicide X",
+        "type": "Chemical"
+      },
+      "style": { "background-color": "#6dce9e" }
+    },
+    {
+      "id": "n5",
+      "position": { "x": 200, "y": 250 },
+      "caption": "Part",
+      "labels": [],
+      "properties": {
+        "name": "Leaf"
+      },
+      "style": { "background-color": "#dea8fb" }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r0",
+      "fromId": "n0",
+      "toId": "n1",
+      "type": "AFFECTS",
+      "properties": { "weight": "0.9" },
+      "style": {}
+    },
+    {
+      "id": "r1",
+      "fromId": "n0",
+      "toId": "n2",
+      "type": "CAUSES",
+      "properties": { "weight": "0.95" },
+      "style": {}
+    },
+    {
+      "id": "r2",
+      "fromId": "n0",
+      "toId": "n3",
+      "type": "THRIVES_IN",
+      "properties": { "impact_score": "0.8" },
+      "style": {}
+    },
+    {
+      "id": "r3",
+      "fromId": "n4",
+      "toId": "n0",
+      "type": "TREATS",
+      "properties": { "efficiency": "0.85" },
+      "style": {}
+    },
+    {
+      "id": "r4",
+      "fromId": "n2",
+      "toId": "n5",
+      "type": "APPEARS_ON",
+      "properties": {},
+      "style": {}
+    }
+  ]
+}

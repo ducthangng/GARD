@@ -1,0 +1,46 @@
+{
+  "disease": {
+    "name": "Tomato Early Blight",
+    "scientific_name": "Alternaria solani",
+    "description_text": "A common fungal infection that primarily targets the foliage, stems, and fruit of tomato plants. It typically begins on older, lower leaves and progresses upward, characterized by distinctive 'bullseye' patterned lesions that can cause severe defoliation and yield reduction."
+  },
+  "symptoms": [
+    {
+      "name": "Target-Board Leaf Lesions",
+      "visual_description": "Circular to irregular spots, dark brown or black in color, featuring concentric rings that resemble a target or bullseye. The texture appears dry and papery."
+    },
+    {
+      "name": "Chlorotic Halo",
+      "visual_description": "A diffuse, bright yellow zone of tissue surrounding the dark necrotic spots. As the disease progresses, this yellowing expands until the entire leaf turns yellow."
+    },
+    {
+      "name": "Stem Cankers",
+      "visual_description": "Dark, slightly sunken, elongated or oval-shaped lesions on the main stem or branches, often displaying the characteristic concentric ring texture."
+    },
+    {
+      "name": "Apical Fruit Rot",
+      "visual_description": "Large, sunken, dark brown to black spots typically occurring near the stem end of the fruit. The texture is leathery or velvety with visible concentric ridges."
+    }
+  ],
+  "environment": {
+    "condition": "Warm temperatures combined with high humidity, heavy dew, or frequent rain.",
+    "value_range": "24°C - 29°C (75°F - 85°F)"
+  },
+  "control_methods": [
+    {
+      "name": "Crop Rotation",
+      "type": "Cultural",
+      "instruction": "Rotate crops to ensure tomatoes, potatoes, or eggplants are not planted in the same location for at least 2 to 3 years to starve the soil-borne fungus."
+    },
+    {
+      "name": "Mulching and Pruning",
+      "type": "Physical",
+      "instruction": "Apply mulch to the base of plants to prevent soil spores from splashing onto lower leaves. Prune the bottom 20-30cm of leaves to improve airflow and reduce humidity."
+    },
+    {
+      "name": "Copper Fungicide",
+      "type": "Chemical",
+      "instruction": "Apply a fixed copper fungicide spray preventatively or at the very first sign of spots, reapplying every 7-10 days or after rain."
+    }
+  ]
+}

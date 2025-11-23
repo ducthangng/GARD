@@ -1,0 +1,46 @@
+{
+  "disease": {
+    "name": "Tomato Late Blight",
+    "scientific_name": "Phytophthora infestans",
+    "description_text": "A devastating disease caused by an oomycete (water mold) rather than a true fungus. It spreads rapidly in cool, wet weather, capable of killing mature plants within days. It affects all plant parts and is famously responsible for the Irish Potato Famine."
+  },
+  "symptoms": [
+    {
+      "name": "Water-Soaked Leaf Lesions",
+      "visual_description": "Large, irregular spots that appear 'greasy' or water-soaked. They start as pale green or gray-green shapes and rapidly turn necrotic dark brown or black, often crossing major leaf veins."
+    },
+    {
+      "name": "White Sporulation Rings",
+      "visual_description": "A delicate, fuzzy white mold (mycelium) visible primarily on the undersides of leaves, typically forming a ring around the outer edge of the dark lesions during humid conditions."
+    },
+    {
+      "name": "Greasy Stem Lesions",
+      "visual_description": "Dark brown to black discoloration on stems and petioles that looks oily or greasy. Unlike Early Blight, these lesions are not sunken and do not have concentric rings."
+    },
+    {
+      "name": "Mahogany Fruit Rot",
+      "visual_description": "Golden to chocolate-brown (mahogany) patches on the fruit. The texture is firm, rough, and leathery, unlike the soft, mushy rot associated with other diseases."
+    }
+  ],
+  "environment": {
+    "condition": "Cool nights and warm days with extended wetness (rain, fog, or heavy dew).",
+    "value_range": "10°C - 24°C (50°F - 75°F) with humidity >90%"
+  },
+  "control_methods": [
+    {
+      "name": "Immediate Sanitation",
+      "type": "Physical",
+      "instruction": "Remove and destroy infected plants immediately. Do not compost them, as the oomycete can survive. Bag the plant material to prevent spores from spreading during removal."
+    },
+    {
+      "name": "Preventative Fungicide",
+      "type": "Chemical",
+      "instruction": "Apply fungicides containing chlorothalonil or copper before the disease appears if weather conditions are favorable. Late Blight is difficult to cure once established."
+    },
+    {
+      "name": "Drip Irrigation",
+      "type": "Cultural",
+      "instruction": "Use drip irrigation instead of overhead watering to keep foliage dry, as the spores require moisture films on leaves to germinate and infect."
+    }
+  ]
+}

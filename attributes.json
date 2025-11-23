@@ -1,0 +1,100 @@
+{
+  "COMMENT": "Đây là Schema định nghĩa các Node và thuộc tính (Attributes). Các trường có hậu tố '_embedding' hoặc '_vector' là nơi chứa tri thức đã được mã hóa để phục vụ GNN.",
+
+  "NODES": {
+    "Disease": {
+      "description": "Thực thể trung tâm, đại diện cho bệnh học.",
+      "properties": {
+        "id": "string (PK, e.g., 'DIS_001')",
+        "name_vi": "string (e.g., 'Bệnh Sương Mai')",
+        "name_en": "string (e.g., 'Late Blight')",
+        "scientific_name": "string (e.g., 'Phytophthora infestans')",
+        "severity_level": "integer (1-5)",
+        "description_text": "string (Mô tả đầy đủ về bệnh để RAG sử dụng)",
+        
+        "//__MMKG_FIELDS__": "Các trường phục vụ Fusion & Reasoning",
+        "text_embedding": "float_array (Vector 768 chiều từ BERT - đại diện ngữ nghĩa mô tả)",
+        "visual_prototype_vector": "float_array (Vector 2048 chiều từ ResNet - đại diện đặc trưng hình ảnh trung bình của bệnh này)",
+        "cold_start_flag": "boolean (True nếu đây là bệnh mới/ít dữ liệu - để test khả năng Zero-shot)"
+      }
+    },
+
+    "Plant": {
+      "description": "Cây chủ (Host).",
+      "properties": {
+        "id": "string (PK, e.g., 'PLT_01')",
+        "name": "string (e.g., 'Cà chua')",
+        "family": "string (e.g., 'Solanaceae' - Họ Cà)",
+        "description_embedding": "float_array (Vector nhúng mô tả đặc tính sinh học của cây)"
+      }
+    },
+
+    "Symptom": {
+      "description": "Node quan trọng nhất để kết nối Vision và Language[cite: 86].",
+      "properties": {
+        "id": "string (PK, e.g., 'SYM_05')",
+        "name": "string (e.g., 'Đốm lá đồng tâm')",
+        "visual_description": "string (Mô tả chi tiết: 'Vết bệnh hình tròn, màu nâu, có các vòng đồng tâm')",
+        
+        "//__MMKG_FIELDS__": "Giúp mô hình 'nhìn' thấy triệu chứng",
+        "visual_feature_ref": "float_array (Vector đặc trưng hình ảnh chuẩn của triệu chứng này)",
+        "text_embedding": "float_array (Vector nhúng của visual_description)"
+      }
+    },
+
+    "Environment": {
+      "description": "Chứa thông tin ngữ cảnh để giải quyết vấn đề 'Mù ngữ cảnh' của CV[cite: 7].",
+      "properties": {
+        "id": "string (PK, e.g., 'ENV_HUMID')",
+        "condition_type": "string (e.g., 'Humidity', 'Temperature', 'Season')",
+        "value_range": "string (e.g., '>90%', '20-25C', 'Winter')",
+        "context_embedding": "float_array (Vector nhúng ngữ cảnh để GNN lan truyền thông tin)"
+      }
+    },
+
+    "ControlMethod": {
+      "description": "Biện pháp xử lý (để đưa ra khuyến nghị).",
+      "properties": {
+        "id": "string (PK, e.g., 'CTRL_01')",
+        "name": "string (e.g., 'Fungicide X')",
+        "type": "string (e.g., 'Chemical', 'Biological', 'Mechanical')",
+        "instruction": "string (Hướng dẫn sử dụng chi tiết)",
+        "instruction_embedding": "float_array (Vector nhúng hướng dẫn)"
+      }
+    }
+  },
+
+  "RELATIONSHIPS": {
+    "COMMENT": "Định nghĩa các cạnh nối (Edges) để GNN thực hiện Message Passing[cite: 48].",
+    "EDGES": [
+      {
+        "source": "Disease",
+        "relationship": "AFFECTS",
+        "target": "Plant",
+        "weight": "float (Mức độ phổ biến của bệnh trên cây này)"
+      },
+      {
+        "source": "Disease",
+        "relationship": "CAUSES",
+        "target": "Symptom",
+        "weight": "float (Tần suất xuất hiện triệu chứng, e.g., 0.9 nghĩa là 90% ca bệnh đều có triệu chứng này)"
+      },
+      {
+        "source": "Disease",
+        "relationship": "THRIVES_IN",
+        "target": "Environment",
+        "properties": {
+           "impact_score": "float (Môi trường này tác động mạnh thế nào đến sự lây lan)"
+        }
+      },
+      {
+        "source": "ControlMethod",
+        "relationship": "TREATS",
+        "target": "Disease",
+        "properties": {
+           "efficiency": "float (Hiệu quả điều trị, e.g., 0.85)"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "disease": {
+    "name": "Tomato Leaf Mold",
+    "scientific_name": "Passalora fulva (syn. Cladosporium fulvum)",
+    "description_text": "A fungal disease most common in greenhouses or high tunnels due to poor air circulation. It primarily attacks foliage, causing leaves to curl, wither, and drop, which significantly reduces fruit yield."
+  },
+  "symptoms": [
+    {
+      "name": "Upper Surface Chlorosis",
+      "visual_description": "Pale green or yellowish spots appearing on the top side of older leaves. These spots have indefinite, diffuse margins and lack the concentric rings found in Early Blight."
+    },
+    {
+      "name": "Lower Surface Fungal Growth",
+      "visual_description": "Patches of dense, velvety mold found on the underside of the leaf, directly beneath the yellow spots. The color ranges from olive-green to purplish-brown."
+    },
+    {
+      "name": "Leaf Curling and Necrosis",
+      "visual_description": "As the infection advances, the leaf tissue becomes brittle and brown. The leaves often curl longitudinally and wither, but typically remain attached to the stem."
+    },
+    {
+      "name": "Blossom/Fruit Infection (Rare)",
+      "visual_description": "Smooth, black, leathery rot appearing on the stem end of the fruit. This is less common than foliar symptoms."
+    }
+  ],
+  "environment": {
+    "condition": "High relative humidity is the critical driver, often caused by poor ventilation in covered growing spaces.",
+    "value_range": "Humidity >85% and temperatures between 21°C - 24°C (70°F - 75°F)"
+  },
+  "control_methods": [
+    {
+      "name": "Ventilation Management",
+      "type": "Cultural",
+      "instruction": "Increase spacing between plants and use fans or open vents in greenhouses to keep relative humidity below 85% and promote air circulation."
+    },
+    {
+      "name": "Resistant Varieties",
+      "type": "Genetic",
+      "instruction": "Select hybrid tomato varieties labeled with resistance code 'Cf', which indicates genetic resistance to specific races of Cladosporium fulvum."
+    },
+    {
+      "name": "Calcium Chloride Spray",
+      "type": "Chemical/Organic",
+      "instruction": "Apply calcium chloride based sprays, which have been shown to reduce the severity of fungal growth when applied at the onset of symptoms."
+    }
+  ]
+}

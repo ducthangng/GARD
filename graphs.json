@@ -1,0 +1,60 @@
+{
+  "graph_data": {
+    "nodes": [
+      {
+        "id": "DIS_001",
+        "label": "Disease",
+        "properties": {
+          "name": "Tomato Late Blight (Sương mai)",
+          "scientific_name": "Phytophthora infestans",
+          "description": "Bệnh gây hại trên lá, thân và quả. Vết bệnh ban đầu là các đốm nhỏ...",
+          
+          "//__MMKG_AI_DATA__": "Dữ liệu phục vụ Reasoning & Fusion",
+          "text_embedding": [0.12, -0.55, 0.89, "...", "Vector BERT 768 chiều mô tả bệnh"],
+          "visual_prototype": [-0.05, 0.22, "...", "Vector ResNet đại diện hình ảnh bệnh"]
+        }
+      },
+      {
+        "id": "SYM_01",
+        "label": "Symptom",
+        "properties": {
+          "name": "Water-soaked spots (Vết sũng nước)",
+          "visual_description": "Vết bệnh sũng nước màu xanh xám, sau chuyển sang nâu đen.",
+          
+          "//__MMKG_AI_DATA__": "Quan trọng cho Cross-Modal Attention",
+          "visual_feature_ref": [0.88, 0.11, "...", "Vector đặc trưng hình ảnh của triệu chứng này"]
+        }
+      },
+      {
+        "id": "ENV_01",
+        "label": "Environment",
+        "properties": {
+          "condition": "High Humidity",
+          "value": ">90%",
+          "context_embedding": [0.01, 0.99, "...", "Vector ngữ cảnh"]
+        }
+      }
+    ],
+    
+    "edges": [
+      {
+        "source": "DIS_001",
+        "relation": "CAUSES",
+        "target": "SYM_01",
+        "properties": {
+          "weight": 0.95, 
+          "note": "Triệu chứng điển hình, xuất hiện ở 95% ca bệnh"
+        }
+      },
+      {
+        "source": "DIS_001",
+        "relation": "THRIVES_IN",
+        "target": "ENV_01",
+        "properties": {
+          "impact_score": 0.8,
+          "note": "Điều kiện tiên quyết để bệnh bùng phát"
+        }
+      }
+    ]
+  }
+}
